@@ -1,0 +1,15 @@
+[project]
+name = "02-basic-fastapi"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "dotenv>=0.9.9",
+    "fastapi>=0.136.1",
+    "openai>=2.36.0",
+    "pydantic>=2.13.4",
+    "pydantic-settings>=2.14.1",
+    "scalar-fastapi>=1.8.2",
+    "uvicorn>=0.46.0",
+]
