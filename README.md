@@ -1,4 +1,4 @@
-#Assignment 2
+# Assignment #2
 
 - FastAPI with single endpoints
 - Include LLM call
